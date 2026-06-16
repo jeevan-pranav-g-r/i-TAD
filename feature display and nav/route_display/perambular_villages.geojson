@@ -1,0 +1,4906 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2025-10-21T21:09:28Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/245589241",
+        "name": "Padalur",
+        "place": "village",
+        "population": "5487",
+        "postal_code": "621109",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy",
+        "wikidata": "Q7123202"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8271564,
+          11.0924117
+        ]
+      },
+      "id": "node/245589241"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/245591409",
+        "name": "Valikandapuram",
+        "place": "village",
+        "population": "3506",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9194375,
+          11.3178099
+        ]
+      },
+      "id": "node/245591409"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/706714662",
+        "name": "Palakadu",
+        "place": "village",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6525224,
+          11.3934986
+        ]
+      },
+      "id": "way/706714662"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/706717685",
+        "name": "Thondamandurai West",
+        "place": "village",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7276756,
+          11.3419615
+        ]
+      },
+      "id": "way/706717685"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/714738774",
+        "name": "Pasumbalur",
+        "place": "village",
+        "population": "5000",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8874249,
+          11.4265283
+        ]
+      },
+      "id": "way/714738774"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1099220269",
+        "name": "Ranjankudi",
+        "name:ta": "ரஞ்சன்குடி",
+        "place": "village",
+        "population": "2603",
+        "postal_code": "621122",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9432011,
+          11.346942
+        ]
+      },
+      "id": "node/1099220269"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2043836091",
+        "place": "village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.1177114,
+          11.3440563
+        ]
+      },
+      "id": "node/2043836091"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2473154914",
+        "name": "Melamathur",
+        "name:ml": "മേലമാത്തൂർ",
+        "name:ta": "மேலமாத்தூர்",
+        "place": "village",
+        "population": "1888",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0409994,
+          11.1905848
+        ]
+      },
+      "id": "node/2473154914"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5418845069",
+        "place": "village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9352521,
+          11.287397
+        ]
+      },
+      "id": "node/5418845069"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5418845250",
+        "name": "Arumadal",
+        "place": "village",
+        "population": "1374",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9359897,
+          11.2646333
+        ]
+      },
+      "id": "node/5418845250"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5418845251",
+        "name": "Kalpadi",
+        "place": "village",
+        "population": "1967",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9210713,
+          11.1919424
+        ]
+      },
+      "id": "node/5418845251"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5418845286",
+        "name": "K Eraiyur",
+        "place": "village",
+        "population": "1499",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9291313,
+          11.2100589
+        ]
+      },
+      "id": "node/5418845286"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5418845441",
+        "name": "Neduvasal",
+        "place": "village",
+        "population": "1332",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9094681,
+          11.2152459
+        ]
+      },
+      "id": "node/5418845441"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5418845458",
+        "name": "Sengunam",
+        "place": "village",
+        "population": "2645",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9177239,
+          11.2696628
+        ]
+      },
+      "id": "node/5418845458"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5418845503",
+        "name": "Elambalur",
+        "name:ml": "എളമ്പലൂർ",
+        "name:ta": "எளம்பலூர்",
+        "place": "village",
+        "population": "4649",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8816804,
+          11.2664246
+        ]
+      },
+      "id": "node/5418845503"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5425056483",
+        "name": "Siruvayalur",
+        "place": "village",
+        "population": "1603",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7398076,
+          11.1529506
+        ]
+      },
+      "id": "node/5425056483"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5425056484",
+        "name": "Kurur",
+        "place": "village",
+        "population": "935",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7535405,
+          11.1470348
+        ]
+      },
+      "id": "node/5425056484"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5425056485",
+        "name": "Chettikulam",
+        "name:ml": "ചെട്ടിക്കുളം",
+        "name:ta": "செட்டிக்குளம்",
+        "place": "village",
+        "population": "5960",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7752557,
+          11.1347186
+        ]
+      },
+      "id": "node/5425056485"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5425056486",
+        "name": "Bommanapadi",
+        "place": "village",
+        "population": "3094",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7716079,
+          11.1503506
+        ]
+      },
+      "id": "node/5425056486"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5425056487",
+        "name": "Mavilangai",
+        "place": "village",
+        "population": "1129",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7557775,
+          11.1239179
+        ]
+      },
+      "id": "node/5425056487"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6041495358",
+        "name": "Veeramanallur",
+        "place": "village",
+        "population": "695",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.1363315,
+          11.3441565
+        ]
+      },
+      "id": "node/6041495358"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6044251037",
+        "name": "Kolathur",
+        "place": "village",
+        "population": "2373",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9778635,
+          11.1106949
+        ]
+      },
+      "id": "node/6044251037"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6044251043",
+        "name": "Arunagirimangalam",
+        "place": "village",
+        "population": "512",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0191097,
+          11.1196195
+        ]
+      },
+      "id": "node/6044251043"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6044251049",
+        "name": "Ramalingapuram",
+        "place": "village",
+        "population": "914",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0440734,
+          11.1106923
+        ]
+      },
+      "id": "node/6044251049"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6044251062",
+        "name": "Nattarmangalam",
+        "place": "village",
+        "population": "1846",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7981264,
+          11.1401627
+        ]
+      },
+      "id": "node/6044251062"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6044251074",
+        "name": "Koothanur",
+        "place": "village",
+        "population": "695",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8034792,
+          11.1218411
+        ]
+      },
+      "id": "node/6044251074"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6044251079",
+        "name": "Irur",
+        "place": "village",
+        "population": "2830",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8345894,
+          11.1288584
+        ]
+      },
+      "id": "node/6044251079"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6044251084",
+        "name": "Kolakkanatham",
+        "place": "village",
+        "population": "2474",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9524122,
+          11.1193457
+        ]
+      },
+      "id": "node/6044251084"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6044319874",
+        "name": "Allinagaram",
+        "place": "village",
+        "population": "1000",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0630049,
+          11.1569159
+        ]
+      },
+      "id": "node/6044319874"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6044319986",
+        "name": "Kunnam",
+        "name:ml": "കുന്നം",
+        "name:ta": "குன்னம்",
+        "place": "village",
+        "population": "3416",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0213195,
+          11.231148
+        ]
+      },
+      "id": "node/6044319986"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6044319998",
+        "name": "Vellamuthur",
+        "place": "village",
+        "population": "815",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.873921,
+          11.2100118
+        ]
+      },
+      "id": "node/6044319998"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6044320028",
+        "name": "Perali",
+        "place": "village",
+        "population": "3110",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9512558,
+          11.2324317
+        ]
+      },
+      "id": "node/6044320028"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6044320057",
+        "place": "village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9827526,
+          11.2427567
+        ]
+      },
+      "id": "node/6044320057"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6044320070",
+        "name": "Siruvachur",
+        "name:ml": "സിറുവാച്ചൂർ",
+        "name:ta": "சிறுவாச்சூர்",
+        "place": "village",
+        "population": "4765",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8690448,
+          11.1907735
+        ]
+      },
+      "id": "node/6044320070"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7142443920",
+        "name": "Alathur",
+        "place": "village",
+        "population": "777",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy",
+        "wikidata": "Q30692977"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8452291,
+          11.1359187
+        ]
+      },
+      "id": "node/7142443920"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7142443921",
+        "name": "Veppanthattai",
+        "place": "village",
+        "population": "3084",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8219058,
+          11.3399039
+        ]
+      },
+      "id": "node/7142443921"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9235789414",
+        "name": "Poolambadi",
+        "place": "village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7144339,
+          11.4121053
+        ]
+      },
+      "id": "node/9235789414"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9235789415",
+        "name": "Arumbavur",
+        "place": "village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7297869,
+          11.3796173
+        ]
+      },
+      "id": "node/9235789415"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9235789416",
+        "name": "Kurumbalur",
+        "place": "village",
+        "wikidata": "Q2242807"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8010263,
+          11.235275
+        ]
+      },
+      "id": "node/9235789416"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9237086746",
+        "name": "Pasumbalur",
+        "place": "village",
+        "population": "3576",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8886058,
+          11.4279956
+        ]
+      },
+      "id": "node/9237086746"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9243031114",
+        "place": "village"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6907017,
+          11.1577295
+        ]
+      },
+      "id": "node/9243031114"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9243031115",
+        "name": "Adaikkampatti",
+        "place": "village",
+        "population": "2347",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6846936,
+          11.1648871
+        ]
+      },
+      "id": "node/9243031115"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9536122060",
+        "name": "Therani",
+        "place": "village",
+        "population": "2137",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8685107,
+          11.1042523
+        ]
+      },
+      "id": "node/9536122060"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9536122063",
+        "name": "Anaipady",
+        "place": "village",
+        "population": "1007",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9389992,
+          11.098904
+        ]
+      },
+      "id": "node/9536122063"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9536122064",
+        "name": "Aiyinapuram",
+        "place": "village",
+        "population": "600",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9288282,
+          11.1078528
+        ]
+      },
+      "id": "node/9536122064"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9561846249",
+        "name": "Thirupeir",
+        "place": "village",
+        "population": "1113",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8005757,
+          11.2595089
+        ]
+      },
+      "id": "node/9561846249"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10017497067",
+        "name": "Thotiyapatti",
+        "place": "village",
+        "population": "456",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7258239,
+          11.0952678
+        ]
+      },
+      "id": "node/10017497067"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11231271498",
+        "name": "Govindapuram",
+        "place": "village",
+        "population": "893",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.077641,
+          11.1821945
+        ]
+      },
+      "id": "node/11231271498"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391515864",
+        "name": "Thanganagaram",
+        "place": "village",
+        "population": "558",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0340438,
+          11.2118292
+        ]
+      },
+      "id": "node/11391515864"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391515865",
+        "name": "Mangalam",
+        "place": "village",
+        "population": "530",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0732717,
+          11.1824032
+        ]
+      },
+      "id": "node/11391515865"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391515867",
+        "name": "Keelamathur",
+        "place": "village",
+        "population": "1288",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0611583,
+          11.1822205
+        ]
+      },
+      "id": "node/11391515867"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391515868",
+        "name": "Elanthankuzhi",
+        "place": "village",
+        "population": "840",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0337396,
+          11.1700557
+        ]
+      },
+      "id": "node/11391515868"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522463",
+        "name": "A Kudikadu",
+        "place": "village",
+        "population": "1121",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9162358,
+          11.1616327
+        ]
+      },
+      "id": "node/11391522463"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522464",
+        "name": "Ayyalur",
+        "place": "village",
+        "population": "2257",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8868741,
+          11.1783228
+        ]
+      },
+      "id": "node/11391522464"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522465",
+        "name": "Pudhu Naduvalur",
+        "place": "village",
+        "population": "1601",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8337512,
+          11.2098763
+        ]
+      },
+      "id": "node/11391522465"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522466",
+        "name": "Mettur",
+        "place": "village",
+        "population": "522",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8292025,
+          11.2124463
+        ]
+      },
+      "id": "node/11391522466"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522467",
+        "name": "Nochiam",
+        "place": "village",
+        "population": "1840",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8533683,
+          11.2137216
+        ]
+      },
+      "id": "node/11391522467"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522468",
+        "name": "Selliyampalayam",
+        "place": "village",
+        "population": "633",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8448,
+          11.20248
+        ]
+      },
+      "id": "node/11391522468"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522571",
+        "name": "Kurumbapalayam",
+        "place": "village",
+        "population": "853",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9538564,
+          11.1854458
+        ]
+      },
+      "id": "node/11391522571"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522572",
+        "name": "Seeranatham",
+        "place": "village",
+        "population": "684",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0171787,
+          11.1702989
+        ]
+      },
+      "id": "node/11391522572"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522573",
+        "name": "Adhanur",
+        "place": "village",
+        "population": "1560",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9985875,
+          11.1849144
+        ]
+      },
+      "id": "node/11391522573"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522575",
+        "name": "Kottarai",
+        "place": "village",
+        "population": "1068",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9816696,
+          11.1774325
+        ]
+      },
+      "id": "node/11391522575"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522577",
+        "name": "Thondapadi",
+        "place": "village",
+        "population": "700",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.05353,
+          11.16106
+        ]
+      },
+      "id": "node/11391522577"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522578",
+        "name": "Bujangarayanallur",
+        "place": "village",
+        "population": "709",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0315198,
+          11.1342326
+        ]
+      },
+      "id": "node/11391522578"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522579",
+        "name": "Zamin Peraiyur",
+        "place": "village",
+        "population": "960",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0287759,
+          11.1357764
+        ]
+      },
+      "id": "node/11391522579"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522583",
+        "name": "Nochikkulam",
+        "place": "village",
+        "population": "1759",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.04985,
+          11.13573
+        ]
+      },
+      "id": "node/11391522583"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522584",
+        "name": "Athur",
+        "place": "village",
+        "population": "1369",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.05657,
+          11.09659
+        ]
+      },
+      "id": "node/11391522584"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522585",
+        "name": "Rasulabath",
+        "place": "village",
+        "population": "638",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0401588,
+          11.1123447
+        ]
+      },
+      "id": "node/11391522585"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522586",
+        "name": "Thimmur",
+        "place": "village",
+        "population": "1540",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.00365,
+          11.09874
+        ]
+      },
+      "id": "node/11391522586"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522588",
+        "name": "Sillakudi",
+        "place": "village",
+        "population": "1256",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0114147,
+          11.0757459
+        ]
+      },
+      "id": "node/11391522588"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522589",
+        "name": "Methal",
+        "place": "village",
+        "population": "1190",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.03391,
+          11.09391
+        ]
+      },
+      "id": "node/11391522589"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522591",
+        "name": "Pilimisai",
+        "place": "village",
+        "population": "1396",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0003079,
+          11.1574373
+        ]
+      },
+      "id": "node/11391522591"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522592",
+        "name": "Illuppaikudi",
+        "place": "village",
+        "population": "1000",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9888867,
+          11.1501479
+        ]
+      },
+      "id": "node/11391522592"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522593",
+        "name": "Koothur",
+        "place": "village",
+        "population": "1269",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0134116,
+          11.1557279
+        ]
+      },
+      "id": "node/11391522593"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522594",
+        "name": "Gudalur",
+        "place": "village",
+        "population": "1802",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0033183,
+          11.1359331
+        ]
+      },
+      "id": "node/11391522594"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522595",
+        "name": "Sathanur",
+        "place": "village",
+        "population": "1417",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9763125,
+          11.1543774
+        ]
+      },
+      "id": "node/11391522595"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522597",
+        "name": "Siruganpur",
+        "place": "village",
+        "population": "956",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9284903,
+          11.1601806
+        ]
+      },
+      "id": "node/11391522597"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522598",
+        "name": "Varagupady",
+        "place": "village",
+        "population": "1539",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9021767,
+          11.1560337
+        ]
+      },
+      "id": "node/11391522598"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522602",
+        "name": "Naranamangalam",
+        "place": "village",
+        "population": "2781",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8655976,
+          11.1498289
+        ]
+      },
+      "id": "node/11391522602"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522603",
+        "name": "Pudukkuruchi",
+        "place": "village",
+        "population": "928",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8648574,
+          11.1343437
+        ]
+      },
+      "id": "node/11391522603"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522604",
+        "name": "Karai",
+        "place": "village",
+        "population": "3149",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8800495,
+          11.1336221
+        ]
+      },
+      "id": "node/11391522604"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522605",
+        "name": "Thiruvalakkuruchi",
+        "place": "village",
+        "population": "1938",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8446777,
+          11.1048531
+        ]
+      },
+      "id": "node/11391522605"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522606",
+        "name": "Vijayagopalapuram",
+        "place": "village",
+        "population": "898",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8564159,
+          11.1632221
+        ]
+      },
+      "id": "node/11391522606"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522607",
+        "name": "Marudhadi",
+        "place": "village",
+        "population": "897",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8422715,
+          11.1698857
+        ]
+      },
+      "id": "node/11391522607"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522608",
+        "name": "Perumalpalayam",
+        "place": "village",
+        "population": "535",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.831868,
+          11.1205895
+        ]
+      },
+      "id": "node/11391522608"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522609",
+        "name": "Thenur",
+        "place": "village",
+        "population": "2154",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7150533,
+          11.0885389
+        ]
+      },
+      "id": "node/11391522609"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522610",
+        "name": "Kannapadi",
+        "place": "village",
+        "population": "1565",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7170642,
+          11.1059287
+        ]
+      },
+      "id": "node/11391522610"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522612",
+        "name": "Palaya Viralipatti",
+        "place": "village",
+        "population": "1066",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.72654,
+          11.12587
+        ]
+      },
+      "id": "node/11391522612"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522613",
+        "name": "Pudhu Viralipatti",
+        "place": "village",
+        "population": "1248",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7350999,
+          11.1309532
+        ]
+      },
+      "id": "node/11391522613"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522614",
+        "name": "Mangoon",
+        "place": "village",
+        "population": "579",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7484131,
+          11.1725291
+        ]
+      },
+      "id": "node/11391522614"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522615",
+        "alt_name": "Thuraiyur Kalathur",
+        "name": "T Kalathur",
+        "place": "village",
+        "population": "3844",
+        "source:alt_name": "SOI",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6918656,
+          11.1364595
+        ]
+      },
+      "id": "node/11391522615"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522616",
+        "name": "Pudhuammapalayam",
+        "place": "village",
+        "population": "815",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7154721,
+          11.1397358
+        ]
+      },
+      "id": "node/11391522616"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522617",
+        "name": "Eachampatti",
+        "place": "village",
+        "population": "514",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.71779,
+          11.13542
+        ]
+      },
+      "id": "node/11391522617"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522618",
+        "name": "Elanthalapatty",
+        "place": "village",
+        "population": "1296",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6907223,
+          11.1422642
+        ]
+      },
+      "id": "node/11391522618"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391522619",
+        "name": "Nakksalem",
+        "place": "village",
+        "population": "3560",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7207066,
+          11.1611321
+        ]
+      },
+      "id": "node/11391522619"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536569",
+        "name": "Renganathapuram",
+        "place": "village",
+        "population": "619",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8171,
+          11.22064
+        ]
+      },
+      "id": "node/11391536569"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536570",
+        "name": "Senjeri",
+        "place": "village",
+        "population": "2238",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8278516,
+          11.2384363
+        ]
+      },
+      "id": "node/11391536570"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536572",
+        "name": "Erayasamuthiram",
+        "place": "village",
+        "population": "914",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8891179,
+          11.2061663
+        ]
+      },
+      "id": "node/11391536572"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536573",
+        "name": "Kavulpalayam",
+        "place": "village",
+        "population": "1453",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.91812,
+          11.23254
+        ]
+      },
+      "id": "node/11391536573"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536575",
+        "name": "Mahatma Gandhi Nagar",
+        "place": "village",
+        "population": "445",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8633001,
+          11.2682725
+        ]
+      },
+      "id": "node/11391536575"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536576",
+        "name": "Alambadi",
+        "place": "village",
+        "population": "1757",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.82889,
+          11.2587461
+        ]
+      },
+      "id": "node/11391536576"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536577",
+        "name": "Koneripalayam",
+        "place": "village",
+        "population": "1624",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.85619,
+          11.26051
+        ]
+      },
+      "id": "node/11391536577"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536578",
+        "name": "MGR Nagar",
+        "place": "village",
+        "population": "773",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8931687,
+          11.2803022
+        ]
+      },
+      "id": "node/11391536578"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536581",
+        "name": "Indhira Nagar",
+        "place": "village",
+        "population": "948",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.89941,
+          11.27366
+        ]
+      },
+      "id": "node/11391536581"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536582",
+        "name": "Vadakkumadevi",
+        "place": "village",
+        "population": "2648",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8745733,
+          11.2930379
+        ]
+      },
+      "id": "node/11391536582"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536584",
+        "name": "Somandaputhur",
+        "place": "village",
+        "population": "752",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8553079,
+          11.2832291
+        ]
+      },
+      "id": "node/11391536584"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536585",
+        "name": "Keelakkarai",
+        "place": "village",
+        "population": "663",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8333183,
+          11.3020412
+        ]
+      },
+      "id": "node/11391536585"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536586",
+        "name": "Pappankarai",
+        "place": "village",
+        "population": "624",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8400017,
+          11.3117691
+        ]
+      },
+      "id": "node/11391536586"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536587",
+        "name": "Esanai",
+        "place": "village",
+        "population": "6112",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8300313,
+          11.2986558
+        ]
+      },
+      "id": "node/11391536587"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536589",
+        "name": "Navalur",
+        "place": "village",
+        "population": "1293",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7724803,
+          11.2692971
+        ]
+      },
+      "id": "node/11391536589"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536590",
+        "name": "Melapuliyur",
+        "place": "village",
+        "population": "2505",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7673621,
+          11.2653298
+        ]
+      },
+      "id": "node/11391536590"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536591",
+        "name": "Thambirampatti",
+        "place": "village",
+        "population": "598",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8070312,
+          11.2088556
+        ]
+      },
+      "id": "node/11391536591"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536592",
+        "name": "Vellur",
+        "place": "village",
+        "population": "2260",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7883567,
+          11.186888
+        ]
+      },
+      "id": "node/11391536592"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536593",
+        "name": "Pudhuvellur",
+        "place": "village",
+        "population": "547",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7907885,
+          11.1907582
+        ]
+      },
+      "id": "node/11391536593"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536594",
+        "name": "Keelakanavai",
+        "place": "village",
+        "population": "696",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8014166,
+          11.2007633
+        ]
+      },
+      "id": "node/11391536594"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536595",
+        "name": "Chatramanai",
+        "place": "village",
+        "population": "3476",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7804441,
+          11.1686616
+        ]
+      },
+      "id": "node/11391536595"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536598",
+        "name": "Pudhuattur",
+        "place": "village",
+        "population": "843",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7721387,
+          11.2245638
+        ]
+      },
+      "id": "node/11391536598"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536599",
+        "name": "Kalarampatti",
+        "place": "village",
+        "population": "3132",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7418961,
+          11.2003533
+        ]
+      },
+      "id": "node/11391536599"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536600",
+        "name": "Ammapalayam",
+        "place": "village",
+        "population": "5371",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.740215,
+          11.2173696
+        ]
+      },
+      "id": "node/11391536600"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11391536601",
+        "name": "Ladapuram",
+        "place": "village",
+        "population": "7570",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7464385,
+          11.2359037
+        ]
+      },
+      "id": "node/11391536601"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279947",
+        "name": "Thungapuram",
+        "place": "village",
+        "population": "1975",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.10821,
+          11.29319
+        ]
+      },
+      "id": "node/11393279947"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279948",
+        "name": "Koilpalayam",
+        "place": "village",
+        "population": "2540",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.1008688,
+          11.28323
+        ]
+      },
+      "id": "node/11393279948"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279949",
+        "name": "Karaipadi",
+        "place": "village",
+        "population": "604",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.1231293,
+          11.3239228
+        ]
+      },
+      "id": "node/11393279949"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279950",
+        "name": "Thenur",
+        "place": "village",
+        "population": "1050",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0993392,
+          11.2874396
+        ]
+      },
+      "id": "node/11393279950"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279952",
+        "name": "Kothavasal",
+        "place": "village",
+        "population": "538",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0848708,
+          11.2070316
+        ]
+      },
+      "id": "node/11393279952"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279953",
+        "name": "Thunichapadi",
+        "place": "village",
+        "population": "575",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0701067,
+          11.243783
+        ]
+      },
+      "id": "node/11393279953"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279954",
+        "name": "Periyavenmani",
+        "place": "village",
+        "population": "976",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0601444,
+          11.2283416
+        ]
+      },
+      "id": "node/11393279954"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279955",
+        "name": "Kolappadi",
+        "place": "village",
+        "population": "1773",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0651205,
+          11.2368232
+        ]
+      },
+      "id": "node/11393279955"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279956",
+        "name": "Chinnavenmani",
+        "place": "village",
+        "population": "1827",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0631895,
+          11.2217464
+        ]
+      },
+      "id": "node/11393279956"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279957",
+        "name": "Puduvettakudi",
+        "place": "village",
+        "population": "3021",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0829459,
+          11.2614665
+        ]
+      },
+      "id": "node/11393279957"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279958",
+        "name": "Nallarikkai",
+        "place": "village",
+        "population": "2251",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0869496,
+          11.2412143
+        ]
+      },
+      "id": "node/11393279958"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279959",
+        "name": "Kadur",
+        "place": "village",
+        "population": "2543",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.10351,
+          11.26105
+        ]
+      },
+      "id": "node/11393279959"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279961",
+        "alt_name": "Pedaiyachikottakadu",
+        "name": "Pudhukudisai",
+        "place": "village",
+        "population": "542",
+        "source:alt_name": "SOI",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0892261,
+          11.2274498
+        ]
+      },
+      "id": "node/11393279961"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279962",
+        "name": "Kallamputhur",
+        "place": "village",
+        "population": "760",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0324478,
+          11.2681379
+        ]
+      },
+      "id": "node/11393279962"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279963",
+        "name": "Andhur",
+        "place": "village",
+        "population": "1850",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0261339,
+          11.2531683
+        ]
+      },
+      "id": "node/11393279963"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279964",
+        "name": "Varagur",
+        "place": "village",
+        "population": "1326",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0407981,
+          11.25253
+        ]
+      },
+      "id": "node/11393279964"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279965",
+        "name": "Odhiyam",
+        "place": "village",
+        "population": "1406",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9926412,
+          11.217186
+        ]
+      },
+      "id": "node/11393279965"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279966",
+        "name": "Moongilpadi",
+        "place": "village",
+        "population": "856",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0029891,
+          11.2023888
+        ]
+      },
+      "id": "node/11393279966"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279967",
+        "name": "Periyammapalayam",
+        "place": "village",
+        "population": "1575",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0127283,
+          11.1955351
+        ]
+      },
+      "id": "node/11393279967"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393279968",
+        "name": "Panangur",
+        "place": "village",
+        "population": "980",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9437806,
+          11.1894239
+        ]
+      },
+      "id": "node/11393279968"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293413",
+        "name": "Sirunila",
+        "place": "village",
+        "population": "1390",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8517817,
+          11.4590735
+        ]
+      },
+      "id": "node/11393293413"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293414",
+        "name": "Kaikalathur",
+        "place": "village",
+        "population": "1796",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8564154,
+          11.4798325
+        ]
+      },
+      "id": "node/11393293414"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293415",
+        "name": "Velluvadi",
+        "place": "village",
+        "population": "945",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9088102,
+          11.4695732
+        ]
+      },
+      "id": "node/11393293415"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293416",
+        "name": "Pillangulam",
+        "place": "village",
+        "population": "1725",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8557037,
+          11.5169838
+        ]
+      },
+      "id": "node/11393293416"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293418",
+        "name": "Kariyanur",
+        "place": "village",
+        "population": "1648",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8912469,
+          11.4856911
+        ]
+      },
+      "id": "node/11393293418"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293420",
+        "name": "Padhangi",
+        "place": "village",
+        "population": "1728",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.85924,
+          11.47742
+        ]
+      },
+      "id": "node/11393293420"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293421",
+        "name": "Perunila",
+        "place": "village",
+        "population": "988",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8706337,
+          11.4922977
+        ]
+      },
+      "id": "node/11393293421"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293422",
+        "name": "Velluvadi colony",
+        "place": "village",
+        "population": "550",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9066108,
+          11.4600079
+        ]
+      },
+      "id": "node/11393293422"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293423",
+        "name": "Ayyanarpalayam",
+        "place": "village",
+        "population": "855",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8149897,
+          11.5010241
+        ]
+      },
+      "id": "node/11393293423"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293424",
+        "name": "Noothappur",
+        "place": "village",
+        "population": "2601",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8251867,
+          11.4636844
+        ]
+      },
+      "id": "node/11393293424"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293425",
+        "name": "Nerkunam",
+        "place": "village",
+        "population": "2211",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8385166,
+          11.4319763
+        ]
+      },
+      "id": "node/11393293425"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293426",
+        "name": "Nerkunam colony",
+        "place": "village",
+        "population": "527",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.846749,
+          11.4128721
+        ]
+      },
+      "id": "node/11393293426"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293427",
+        "name": "Mavilangai",
+        "place": "village",
+        "population": "1076",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8173758,
+          11.4188228
+        ]
+      },
+      "id": "node/11393293427"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293428",
+        "name": "Pandagapadi Harijan colony",
+        "place": "village",
+        "population": "686",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8566851,
+          11.4116435
+        ]
+      },
+      "id": "node/11393293428"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293429",
+        "name": "Venbavur",
+        "place": "village",
+        "population": "2410",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8302025,
+          11.3882696
+        ]
+      },
+      "id": "node/11393293429"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293430",
+        "name": "Pandagapady",
+        "place": "village",
+        "population": "828",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8619558,
+          11.3916959
+        ]
+      },
+      "id": "node/11393293430"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293431",
+        "name": "Periyavadakkarai",
+        "place": "village",
+        "population": "1372",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.82665,
+          11.39108
+        ]
+      },
+      "id": "node/11393293431"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293433",
+        "name": "Pimbalur",
+        "place": "village",
+        "population": "1411",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9001725,
+          11.4005965
+        ]
+      },
+      "id": "node/11393293433"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293434",
+        "name": "Thiruvaladurai",
+        "place": "village",
+        "population": "1666",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9423477,
+          11.4188697
+        ]
+      },
+      "id": "node/11393293434"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293435",
+        "name": "N Puthur",
+        "place": "village",
+        "population": "944",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.88943,
+          11.3872042
+        ]
+      },
+      "id": "node/11393293435"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293436",
+        "name": "Maravanatham",
+        "place": "village",
+        "population": "1103",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.90766,
+          11.39232
+        ]
+      },
+      "id": "node/11393293436"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293437",
+        "name": "Millath Nagar",
+        "place": "village",
+        "population": "1740",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9317926,
+          11.4047531
+        ]
+      },
+      "id": "node/11393293437"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293439",
+        "name": "Peraiyur",
+        "place": "village",
+        "population": "1573",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9637466,
+          11.4003779
+        ]
+      },
+      "id": "node/11393293439"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293440",
+        "name": "Agaram",
+        "place": "village",
+        "population": "957",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9403526,
+          11.4120701
+        ]
+      },
+      "id": "node/11393293440"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293441",
+        "name": "V Kalathur",
+        "place": "village",
+        "population": "3245",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9296446,
+          11.4005928
+        ]
+      },
+      "id": "node/11393293441"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293442",
+        "name": "Vannarampoondi",
+        "place": "village",
+        "population": "757",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9272537,
+          11.4043848
+        ]
+      },
+      "id": "node/11393293442"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293443",
+        "name": "Rayappa Nagar",
+        "place": "village",
+        "population": "1070",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9358396,
+          11.4008945
+        ]
+      },
+      "id": "node/11393293443"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293444",
+        "name": "Mettucheri",
+        "place": "village",
+        "population": "1307",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.93185,
+          11.39157
+        ]
+      },
+      "id": "node/11393293444"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293445",
+        "name": "Ramji Nagar",
+        "place": "village",
+        "population": "530",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9350206,
+          11.42027
+        ]
+      },
+      "id": "node/11393293445"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293446",
+        "name": "Mangalam",
+        "place": "village",
+        "population": "2631",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9536245,
+          11.3472868
+        ]
+      },
+      "id": "node/11393293446"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293447",
+        "name": "A Kudikadu",
+        "place": "village",
+        "population": "1878",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.87733,
+          11.3245
+        ]
+      },
+      "id": "node/11393293447"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293448",
+        "name": "Thevaiur",
+        "place": "village",
+        "population": "1368",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9344879,
+          11.3291854
+        ]
+      },
+      "id": "node/11393293448"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293449",
+        "name": "Anukkur",
+        "place": "village",
+        "population": "2060",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.864135,
+          11.3324456
+        ]
+      },
+      "id": "node/11393293449"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293451",
+        "name": "Brammadesam",
+        "place": "village",
+        "population": "1397",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8996798,
+          11.3097711
+        ]
+      },
+      "id": "node/11393293451"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293452",
+        "name": "Siruvayalur",
+        "place": "village",
+        "population": "505",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8784331,
+          11.3501122
+        ]
+      },
+      "id": "node/11393293452"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293453",
+        "name": "Mettupalayam",
+        "place": "village",
+        "population": "1001",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9192829,
+          11.3537747
+        ]
+      },
+      "id": "node/11393293453"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293454",
+        "name": "Eraiyur",
+        "place": "village",
+        "population": "5522",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9792671,
+          11.3598746
+        ]
+      },
+      "id": "node/11393293454"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293455",
+        "name": "Vallapuram",
+        "place": "village",
+        "population": "779",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9053408,
+          11.3051862
+        ]
+      },
+      "id": "node/11393293455"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293456",
+        "name": "Thambai",
+        "place": "village",
+        "population": "700",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9293011,
+          11.3235946
+        ]
+      },
+      "id": "node/11393293456"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293457",
+        "name": "Sathanavadi",
+        "place": "village",
+        "population": "664",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9008062,
+          11.3632811
+        ]
+      },
+      "id": "node/11393293457"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293461",
+        "alt_name": "Vijayarangashanmukhasundarampuram",
+        "name": "VRRS puram",
+        "place": "village",
+        "population": "589",
+        "source:alt_name": "SOI",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8951966,
+          11.3198554
+        ]
+      },
+      "id": "node/11393293461"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293463",
+        "name": "Neikuppai",
+        "place": "village",
+        "population": "2491",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.86882,
+          11.3614828
+        ]
+      },
+      "id": "node/11393293463"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293465",
+        "name": "Palaiyur",
+        "place": "village",
+        "population": "1189",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8306916,
+          11.3434692
+        ]
+      },
+      "id": "node/11393293465"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393293467",
+        "name": "Arasalur",
+        "place": "village",
+        "population": "2125",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7837392,
+          11.3089325
+        ]
+      },
+      "id": "node/11393293467"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313669",
+        "name": "Annamangalam",
+        "place": "village",
+        "population": "4892",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.795125,
+          11.3259037
+        ]
+      },
+      "id": "node/11393313669"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313670",
+        "name": "Viswakudi",
+        "place": "village",
+        "population": "1315",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.78149,
+          11.33083
+        ]
+      },
+      "id": "node/11393313670"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313671",
+        "name": "Thondapady",
+        "place": "village",
+        "population": "839",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.8407379,
+          11.3525238
+        ]
+      },
+      "id": "node/11393313671"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313672",
+        "name": "Mohamadpatinam",
+        "place": "village",
+        "population": "575",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7847235,
+          11.3422457
+        ]
+      },
+      "id": "node/11393313672"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313673",
+        "name": "Krishnapuram",
+        "place": "village",
+        "population": "2900",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7907518,
+          11.3791306
+        ]
+      },
+      "id": "node/11393313673"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313674",
+        "name": "Venganur",
+        "place": "village",
+        "population": "1100",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7801038,
+          11.3959972
+        ]
+      },
+      "id": "node/11393313674"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313675",
+        "name": "Vengalam",
+        "place": "village",
+        "population": "2530",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.78056,
+          11.37313
+        ]
+      },
+      "id": "node/11393313675"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313676",
+        "name": "Udumbiam",
+        "place": "village",
+        "population": "1227",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7578458,
+          11.4319024
+        ]
+      },
+      "id": "node/11393313676"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313678",
+        "name": "Kallapatti",
+        "place": "village",
+        "population": "1311",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7237017,
+          11.4361095
+        ]
+      },
+      "id": "node/11393313678"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313680",
+        "name": "Ambethkar Nagar",
+        "place": "village",
+        "population": "750",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7335185,
+          11.4075021
+        ]
+      },
+      "id": "node/11393313680"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313681",
+        "name": "Indhira Nagar",
+        "place": "village",
+        "population": "550",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7304,
+          11.39728
+        ]
+      },
+      "id": "node/11393313681"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313682",
+        "name": "Periyammapalayam East",
+        "place": "village",
+        "population": "1022",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7363244,
+          11.4030659
+        ]
+      },
+      "id": "node/11393313682"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313683",
+        "name": "Thaluthalai",
+        "place": "village",
+        "population": "1770",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7446533,
+          11.3761549
+        ]
+      },
+      "id": "node/11393313683"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313684",
+        "name": "Thondamandurai",
+        "place": "village",
+        "population": "5641",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7553333,
+          11.3611063
+        ]
+      },
+      "id": "node/11393313684"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313685",
+        "name": "Vijayapuram",
+        "place": "village",
+        "population": "661",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.7362999,
+          11.3530939
+        ]
+      },
+      "id": "node/11393313685"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313689",
+        "name": "Malayalapatti",
+        "place": "village",
+        "population": "920",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6628694,
+          11.3399444
+        ]
+      },
+      "id": "node/11393313689"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393313690",
+        "name": "Kottarakunnu",
+        "place": "village",
+        "population": "950",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.6703921,
+          11.3540609
+        ]
+      },
+      "id": "node/11393313690"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322769",
+        "name": "Maruvathur",
+        "place": "village",
+        "population": "1331",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9540278,
+          11.210247
+        ]
+      },
+      "id": "node/11393322769"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322770",
+        "name": "Peelvadi",
+        "place": "village",
+        "population": "2136",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9576507,
+          11.2695584
+        ]
+      },
+      "id": "node/11393322770"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322771",
+        "name": "Sirugudal",
+        "place": "village",
+        "population": "2325",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.93591,
+          11.28645
+        ]
+      },
+      "id": "node/11393322771"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322772",
+        "name": "Asur",
+        "place": "village",
+        "population": "1828",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0012723,
+          11.2602781
+        ]
+      },
+      "id": "node/11393322772"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322773",
+        "name": "sithali",
+        "place": "village",
+        "population": "2496",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9753638,
+          11.2546743
+        ]
+      },
+      "id": "node/11393322773"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322774",
+        "name": "Ayeekudi",
+        "place": "village",
+        "population": "1650",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.00946,
+          11.28137
+        ]
+      },
+      "id": "node/11393322774"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322775",
+        "name": "Perumathur Kudikadu",
+        "place": "village",
+        "population": "1424",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0262322,
+          11.3135015
+        ]
+      },
+      "id": "node/11393322775"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322776",
+        "name": "Elumur",
+        "place": "village",
+        "population": "1688",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.99302,
+          11.291
+        ]
+      },
+      "id": "node/11393322776"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322777",
+        "name": "Chinnaparavai",
+        "place": "village",
+        "population": "775",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0356719,
+          11.3056914
+        ]
+      },
+      "id": "node/11393322777"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322778",
+        "name": "Vaithiyanathapuram",
+        "place": "village",
+        "population": "891",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0345545,
+          11.3197037
+        ]
+      },
+      "id": "node/11393322778"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322780",
+        "name": "Andikurumbalur",
+        "place": "village",
+        "population": "520",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0337744,
+          11.3072103
+        ]
+      },
+      "id": "node/11393322780"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322781",
+        "name": "Malavarayanallur",
+        "place": "village",
+        "population": "724",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.00845,
+          11.29191
+        ]
+      },
+      "id": "node/11393322781"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322782",
+        "name": "Paravai",
+        "place": "village",
+        "population": "3454",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0447908,
+          11.2928459
+        ]
+      },
+      "id": "node/11393322782"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322783",
+        "name": "Murukkangudi",
+        "place": "village",
+        "population": "1875",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9912923,
+          11.3188512
+        ]
+      },
+      "id": "node/11393322783"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322784",
+        "name": "S Kudikadu",
+        "place": "village",
+        "population": "586",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9759339,
+          11.3070471
+        ]
+      },
+      "id": "node/11393322784"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322785",
+        "name": "Kilapuliyur",
+        "place": "village",
+        "population": "3238",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9640898,
+          11.2990152
+        ]
+      },
+      "id": "node/11393322785"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322787",
+        "name": "Karkudi",
+        "place": "village",
+        "population": "1131",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0103951,
+          11.3175583
+        ]
+      },
+      "id": "node/11393322787"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322788",
+        "name": "Namaiyur",
+        "place": "village",
+        "population": "1775",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9750421,
+          11.3258286
+        ]
+      },
+      "id": "node/11393322788"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322789",
+        "name": "Puthur",
+        "place": "village",
+        "population": "875",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9654591,
+          11.3123402
+        ]
+      },
+      "id": "node/11393322789"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322790",
+        "alt_name": "Mannargudi",
+        "name": "Celon Colony",
+        "place": "village",
+        "population": "1010",
+        "source:alt_name": "SOI",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9411938,
+          11.3061108
+        ]
+      },
+      "id": "node/11393322790"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322791",
+        "name": "Ponnagaram",
+        "place": "village",
+        "population": "1100",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.98372,
+          11.33123
+        ]
+      },
+      "id": "node/11393322791"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322792",
+        "name": "Milagainatham",
+        "place": "village",
+        "population": "531",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0246087,
+          11.3568875
+        ]
+      },
+      "id": "node/11393322792"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322793",
+        "name": "kathalaimedu",
+        "place": "village",
+        "population": "840",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.04833,
+          11.35558
+        ]
+      },
+      "id": "node/11393322793"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322794",
+        "name": "Palaiyaarasamangalam",
+        "place": "village",
+        "population": "580",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.06182,
+          11.35244
+        ]
+      },
+      "id": "node/11393322794"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322795",
+        "name": "Perumathur",
+        "place": "village",
+        "population": "2046",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0201084,
+          11.3401771
+        ]
+      },
+      "id": "node/11393322795"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322796",
+        "name": "Kiliyur",
+        "place": "village",
+        "population": "790",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0336034,
+          11.3410607
+        ]
+      },
+      "id": "node/11393322796"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322797",
+        "name": "Nallur",
+        "place": "village",
+        "population": "676",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.00295,
+          11.34582
+        ]
+      },
+      "id": "node/11393322797"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322798",
+        "name": "Vadakkalur",
+        "place": "village",
+        "population": "1627",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.05256,
+          11.36098
+        ]
+      },
+      "id": "node/11393322798"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322799",
+        "name": "Vadakkalur Agaram",
+        "place": "village",
+        "population": "580",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.045662,
+          11.3477271
+        ]
+      },
+      "id": "node/11393322799"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322800",
+        "name": "Veppur",
+        "place": "village",
+        "population": "3208",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.06588,
+          11.31987
+        ]
+      },
+      "id": "node/11393322800"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322801",
+        "alt_name": "Govindarajappattinam",
+        "name": "G R Pattinam",
+        "place": "village",
+        "population": "520",
+        "source:alt_name": "SOI",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.097176,
+          11.3342836
+        ]
+      },
+      "id": "node/11393322801"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322802",
+        "name": "Kilumathur",
+        "place": "village",
+        "population": "1712",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0825011,
+          11.3426663
+        ]
+      },
+      "id": "node/11393322802"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322803",
+        "name": "Nannai",
+        "place": "village",
+        "population": "1986",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0559263,
+          11.3279641
+        ]
+      },
+      "id": "node/11393322803"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322804",
+        "name": "Sathanatham",
+        "place": "village",
+        "population": "780",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.06384,
+          11.33182
+        ]
+      },
+      "id": "node/11393322804"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322805",
+        "name": "Olaipadi",
+        "place": "village",
+        "population": "1950",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0882076,
+          11.3291421
+        ]
+      },
+      "id": "node/11393322805"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322806",
+        "name": "Kallai",
+        "place": "village",
+        "population": "925",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.081982,
+          11.3217256
+        ]
+      },
+      "id": "node/11393322806"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322807",
+        "name": "Velvimangalam",
+        "place": "village",
+        "population": "2015",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.1491067,
+          11.3509579
+        ]
+      },
+      "id": "node/11393322807"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322809",
+        "name": "Keelaperambalur",
+        "place": "village",
+        "population": "2924",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.1312418,
+          11.3595486
+        ]
+      },
+      "id": "node/11393322809"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322810",
+        "name": "Athiyur Kudikadu",
+        "place": "village",
+        "population": "500",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0861358,
+          11.3658836
+        ]
+      },
+      "id": "node/11393322810"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322811",
+        "name": "Kilumathur Kudikadu",
+        "place": "village",
+        "population": "820",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0865136,
+          11.3606946
+        ]
+      },
+      "id": "node/11393322811"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322812",
+        "name": "Vayalapady",
+        "place": "village",
+        "population": "1850",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.1192646,
+          11.3434358
+        ]
+      },
+      "id": "node/11393322812"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322813",
+        "name": "V Keeranaur",
+        "place": "village",
+        "population": "1722",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.1240762,
+          11.3415838
+        ]
+      },
+      "id": "node/11393322813"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322815",
+        "name": "Kaiperambalur",
+        "place": "village",
+        "population": "690",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0981028,
+          11.3587907
+        ]
+      },
+      "id": "node/11393322815"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322816",
+        "name": "Nova Nagar",
+        "place": "village",
+        "source:name": "SOI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9941631,
+          11.3983956
+        ]
+      },
+      "id": "node/11393322816"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322817",
+        "name": "Thirumandurai",
+        "place": "village",
+        "population": "2887",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0029463,
+          11.3960793
+        ]
+      },
+      "id": "node/11393322817"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322818",
+        "name": "Keeranur",
+        "place": "village",
+        "population": "575",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.9844722,
+          11.398195
+        ]
+      },
+      "id": "node/11393322818"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322819",
+        "name": "Aduthurai",
+        "place": "village",
+        "population": "1697",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0546133,
+          11.4003373
+        ]
+      },
+      "id": "node/11393322819"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322820",
+        "name": "Athiyur",
+        "place": "village",
+        "population": "4420",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0848207,
+          11.3861608
+        ]
+      },
+      "id": "node/11393322820"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322821",
+        "name": "Ogalur",
+        "place": "village",
+        "population": "3753",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0623988,
+          11.3928129
+        ]
+      },
+      "id": "node/11393322821"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322823",
+        "name": "Pennakonam",
+        "place": "village",
+        "population": "3905",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.02535,
+          11.38406
+        ]
+      },
+      "id": "node/11393322823"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322824",
+        "name": "Kalarkalam",
+        "place": "village",
+        "source:name": "SOI"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0629151,
+          11.3868504
+        ]
+      },
+      "id": "node/11393322824"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322826",
+        "name": "Kalanivasal",
+        "place": "village",
+        "population": "771",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0448705,
+          11.3936896
+        ]
+      },
+      "id": "node/11393322826"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322828",
+        "name": "Keelakudikadu",
+        "place": "village",
+        "population": "990",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0359391,
+          11.3901971
+        ]
+      },
+      "id": "node/11393322828"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322829",
+        "alt_name": "Pallakkalingarayanallur",
+        "name": "Pk Nallur",
+        "place": "village",
+        "population": "898",
+        "source:alt_name": "SOI",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.154915,
+          11.3713418
+        ]
+      },
+      "id": "node/11393322829"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322830",
+        "name": "Vashistapuram",
+        "place": "village",
+        "population": "756",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.1243768,
+          11.3868147
+        ]
+      },
+      "id": "node/11393322830"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322831",
+        "name": "Reddy Kudikadu",
+        "place": "village",
+        "population": "650",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.1211258,
+          11.3920357
+        ]
+      },
+      "id": "node/11393322831"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11393322832",
+        "alt_name": "Mettukkalingarayanallur",
+        "name": "Mk Nallur",
+        "place": "village",
+        "population": "920",
+        "source:alt_name": "SOI",
+        "source:name": "pmgsy",
+        "source:population": "pmgsy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.1450767,
+          11.3784528
+        ]
+      },
+      "id": "node/11393322832"
+    }
+  ]
+}
